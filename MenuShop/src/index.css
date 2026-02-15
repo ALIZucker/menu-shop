@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@theme{
+    --color-ali-50: #ff0;
+}
